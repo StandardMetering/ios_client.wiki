@@ -12,3 +12,4 @@ Michael:
 Grant:
 * Concurrency issues
 * Address Questions from email.
+* Deployment Options
