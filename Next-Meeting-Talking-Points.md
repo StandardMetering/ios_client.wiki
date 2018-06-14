@@ -13,3 +13,6 @@ Grant:
 * Concurrency issues
 * Address Questions from email.
 * Deployment Options
+  * Independent
+  * Enterprise solution
+  * Public
