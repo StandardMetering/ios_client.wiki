@@ -1,2 +1,3 @@
 # Standard Metering Wiki
+This wiki is meant to serve as a home for documentation and notes on the project as a whole. If you notice a bug, please create an [issue](https://github.com/StandardMetering/ios_client/issues).
 ***
