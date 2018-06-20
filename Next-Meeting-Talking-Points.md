@@ -11,6 +11,7 @@ Michael:
 
 Grant:
 * Concurrency issues
+* Multiple users on a specific ipad.
 * Address Questions from email.
 * Deployment Options
   * Independent
