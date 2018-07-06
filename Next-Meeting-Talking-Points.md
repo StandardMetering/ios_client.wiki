@@ -13,6 +13,8 @@ Grant:
 * Concurrency issues
 * Multiple users on a single iPad.
 * Address Questions from email.
+* Install Number Generation
+* Server Options
 * Deployment Options
   * Independent
   * Enterprise solution
