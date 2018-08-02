@@ -12,8 +12,7 @@ Michael:
 Grant:
 * Concurrency issues
 * Multiple users on a single iPad.
-* Address Questions from email.
-* Install Number Generation
+* Install Number Generation / Excel File Upload
 * Server Options
 * Deployment Options
   * Independent
