@@ -5,10 +5,6 @@ To add talking points, click the edit button in the top right.
 
 If you have noticed a bug, feel free to list it here, but also please submit an [issue](https://github.com/StandardMetering/ios_client/issues).
 ***
-Brian:
-
-Michael:
-
 Grant:
 * Concurrency issues
 * [Server Options](https://www.inmotionhosting.com/self-managed-vps)
