@@ -11,8 +11,6 @@ Michael:
 
 Grant:
 * Concurrency issues
-* Multiple users on a single iPad.
-* Install Number Generation / Excel File Upload
 * [Server Options](https://www.inmotionhosting.com/self-managed-vps)
 * Deployment Options
   * Independent
