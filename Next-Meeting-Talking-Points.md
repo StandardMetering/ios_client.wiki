@@ -16,5 +16,5 @@ Grant:
 * Server Options
 * Deployment Options
   * Independent
-  * Enterprise solution
+  * [Enterprise solution](https://developer.apple.com/programs/enterprise/enroll/)
   * Public
